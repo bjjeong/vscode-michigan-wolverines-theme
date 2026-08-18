@@ -2,7 +2,7 @@
   "name": "michigan-wolverines-theme",
   "displayName": "Michigan Wolverines",
   "description": "A dark VS Code color theme inspired by the University of Michigan's Maize (#FFCB05) and Blue (#00274C). Full syntax highlighting plus a themed activity bar, sidebar, status bar, tabs, and terminal. Go Blue!",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "bjjeong",
   "license": "MIT",
   "icon": "images/icon.png",

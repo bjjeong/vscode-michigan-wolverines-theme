@@ -39,17 +39,17 @@
     "tab.border": "#001428",
     "editorGroupHeader.tabsBackground": "#001428",
 
-    "editor.background": "#2C4A66",
+    "editor.background": "#1A3350",
     "editor.foreground": "#F0F4F8",
-    "editorLineNumber.foreground": "#7C9BB5",
+    "editorLineNumber.foreground": "#6E8CA8",
     "editorLineNumber.activeForeground": "#FFCB05",
     "editorCursor.foreground": "#FFCB05",
-    "editor.selectionBackground": "#FFCB0555",
-    "editor.inactiveSelectionBackground": "#FFCB0530",
-    "editor.lineHighlightBackground": "#38597A80",
-    "editorIndentGuide.background": "#3E5F80",
+    "editor.selectionBackground": "#FFCB0560",
+    "editor.inactiveSelectionBackground": "#FFCB0535",
+    "editor.lineHighlightBackground": "#24466580",
+    "editorIndentGuide.background": "#2E5271",
     "editorIndentGuide.activeBackground": "#FFCB05",
-    "editorWhitespace.foreground": "#4A6E90",
+    "editorWhitespace.foreground": "#3D5F80",
 
     "editorWidget.background": "#001B33",
     "editorSuggestWidget.background": "#001B33",
@@ -90,7 +90,7 @@
     "scrollbarSlider.hoverBackground": "#00396BB0",
     "scrollbarSlider.activeBackground": "#FFCB05A0",
 
-    "minimap.background": "#2C4A66",
+    "minimap.background": "#1A3350",
     "minimapSlider.background": "#FFCB0530",
 
     "gitDecoration.modifiedResourceForeground": "#FFCB05",

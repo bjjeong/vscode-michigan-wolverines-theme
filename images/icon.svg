@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Michigan Wolverines block M">
+  <!-- Michigan Blue background -->
+  <rect width="128" height="128" rx="24" ry="24" fill="#00274C"/>
+
+  <!-- Maize accent ring -->
+  <rect x="6" y="6" width="116" height="116" rx="19" ry="19"
+        fill="none" stroke="#FFCB05" stroke-width="3" opacity="0.9"/>
+
+  <!-- Block "M" in Maize -->
+  <path fill="#FFCB05"
+        d="M 24 28
+           L 48 28
+           L 64 72
+           L 80 28
+           L 104 28
+           L 104 100
+           L 86 100
+           L 86 62
+           L 69 92
+           L 59 92
+           L 42 62
+           L 42 100
+           L 24 100
+           Z"/>
+</svg>

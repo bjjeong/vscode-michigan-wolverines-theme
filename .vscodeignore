@@ -1,0 +1,13 @@
+.git/**
+.gitignore
+.github/**
+.vscode/**
+.vscode-test/**
+node_modules/**
+images/icon.svg
+*.vsix
+.DS_Store
+**/.DS_Store
+*.log
+npm-debug.log*
+yarn-error.log*
